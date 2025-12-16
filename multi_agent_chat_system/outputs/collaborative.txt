@@ -1,0 +1,10 @@
+[Manager] Received Query: Compare two machine-learning approaches and recommend which is better for our use case.
+[ResearchAgent] Searching knowledge base...
+[AnalysisAgent] Performing analysis...
+[MemoryAgent] Stored knowledge
+
+Final Answer:
+{
+  'analysis': 'Compared techniques: CNN, Transformer',
+  'recommendation': 'CNNs are more suitable for small-scale and resource-constrained environments, while Transformers are better for complex sequence-based tasks.'
+}

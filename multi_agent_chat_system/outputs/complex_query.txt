@@ -1,0 +1,10 @@
+[Manager] Received Query: Research transformer architectures, analyze their computational efficiency, and summarize key trade-offs.
+[ResearchAgent] Searching knowledge base...
+[AnalysisAgent] Performing analysis...
+[MemoryAgent] Stored knowledge
+
+Final Answer:
+{
+  'analysis': 'Compared techniques: Self-Attention, Parallel Processing, Scalability',
+  'conclusion': 'Transformer architectures provide high parallelism and accuracy but require significant computational resources, especially for large models.'
+}

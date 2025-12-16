@@ -1,0 +1,5 @@
+[Manager] Received Query: What did we discuss about neural networks earlier?
+[MemoryAgent] Searching memory...
+
+Final Answer:
+neural networks {'topic': 'neural networks', 'results': ['CNN', 'RNN', 'Transformer', 'MLP']}

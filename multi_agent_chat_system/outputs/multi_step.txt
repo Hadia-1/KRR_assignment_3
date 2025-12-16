@@ -1,0 +1,10 @@
+[Manager] Received Query: Find recent papers on reinforcement learning, analyze their methodologies, and identify common challenges.
+[ResearchAgent] Searching knowledge base...
+[AnalysisAgent] Performing analysis...
+[MemoryAgent] Stored knowledge
+
+Final Answer:
+{
+  'analysis': 'Compared techniques: Q-Learning, Policy Gradients, Actor-Critic',
+  'conclusion': 'Common challenges include sample inefficiency, unstable training, and high computational cost.'
+}

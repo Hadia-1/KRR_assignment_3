@@ -1,0 +1,6 @@
+services:
+  multi-agent:
+    build: .
+    container_name: multi_agent_chat
+    stdin_open: true   # Keep stdin open
+    tty: true          # Allocate a terminal

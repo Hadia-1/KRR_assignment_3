@@ -1,0 +1,10 @@
+[Manager] Received Query: What are the main types of neural networks?
+[ResearchAgent] Searching knowledge base...
+[MemoryAgent] Stored knowledge
+
+Final Answer:
+{
+  'topic': 'neural networks',
+  'results': ['CNN', 'RNN', 'Transformer', 'MLP'],
+  'source': 'Mock KB'
+}
